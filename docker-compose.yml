@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  attrition-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: attrition_predictor_api
+    ports:
+      - "8000:8000"
+    environment:
+      - MODEL_PATH=models/attrition_model.joblib
+      - PREPROCESSOR_PATH=models/preprocessor.joblib
+    restart: always

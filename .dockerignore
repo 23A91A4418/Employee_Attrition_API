@@ -1,0 +1,16 @@
+venv/
+.git/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+*.ipynb
+notebooks/
+scripts/
+tests/
+implementation_plan.md
+task.md
+walkthrough.md
